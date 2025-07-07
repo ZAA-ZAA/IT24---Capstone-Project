@@ -31,7 +31,7 @@ A web-based lot management system with digital map and ownership management for 
 1. Clone the repository
 2. Navigate to the project directory:
    ```bash
-   cd Project1
+   cd IT24---Capstone-Project
    ```
 3. Install dependencies:
    ```bash
